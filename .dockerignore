@@ -1,0 +1,15 @@
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.vscode/
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+.DS_Store
+node_modules/
+dist/
+build/

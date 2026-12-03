@@ -1,0 +1,9 @@
+
+fastapi
+uvicorn[standard]
+Flask
+numpy
+scikit-learn
+joblib
+jinja2
+gunicorn
