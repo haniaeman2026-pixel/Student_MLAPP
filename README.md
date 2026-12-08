@@ -1,68 +1,58 @@
+ <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:07111F,30:102A43,65:1D4E89,100:2563EB&text=STUDENT%20ML%20APP&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Machine%20Learning%20%7C%20FastAPI%20%7C%20Docker&descAlignY=58&descSize=17&animation=fadeIn" />
 
-\<!-- ====================================================== -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Student+Marks+Prediction+Application;Machine+Learning+Powered+Solution;Built+with+Python+and+FastAPI;Containerized+with+Docker" alt="Typing SVG" />
 
-\<!--                  ANIMATED HEADER                       -->
+<br/>
 
-\<!-- ====================================================== -->
+<img src="https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-Containerization-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 
-\<div align="center">
+<br/><br/>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:07111F,25:102A43,55:1D4E89,100:2563EB&text=STUDENT%20ML%20APP&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Machine%20Learning%20%7C%20FastAPI%20%7C%20Docker&descAlignY=58&descSize=17&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:07111F,25:102A43,55:1D4E89,100:2563EB\&text=STUDENT%20ML%20APP\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=38\&desc=Machine%20Learning%20%7C%20FastAPI%20%7C%20Docker\&descAlignY=58\&descSize=17\&animation=fadeIn)" />
+<img src="https://img.shields.io/badge/Model-Linear%20Regression-8B5CF6?style=flat-square" />
+<img src="https://img.shields.io/badge/API-REST-0EA5E9?style=flat-square" />
+<img src="https://img.shields.io/badge/Status-Completed-22C55E?style=flat-square" />
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Student+Marks+Prediction+Application;Powered+by+Machine+Learning;Built+with+Python+and+FastAPI;Containerized+with+Docker](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=21\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Student+Marks+Prediction+Application;Powered+by+Machine+Learning;Built+with+Python+and+FastAPI;Containerized+with+Docker)" alt="Typing SVG" />
-
-\<br/>
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-ML-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Docker-Containerized-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-Containerized-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" />
-\</p>
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-22C55E?style=flat-square](https://img.shields.io/badge/Status-Completed-22C55E?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/Model-Linear%20Regression-8B5CF6?style=flat-square](https://img.shields.io/badge/Model-Linear%20Regression-8B5CF6?style=flat-square)" />
-&#x20; \<img src="[https://img.shields.io/badge/API-REST-0EA5E9?style=flat-square](https://img.shields.io/badge/API-REST-0EA5E9?style=flat-square)" />
-\</p>
-
-\</div>
+</div>
 
 ---
 
-## Overview
+## 01. Project Overview
 
-**Student ML App** is a machine learning-based web application designed to predict student marks based on study hours.
+**Student ML App** is a machine learning-based application designed to predict student marks based on the number of study hours.
 
-The application uses a **Linear Regression** model built with Scikit-learn and exposes its functionality through a FastAPI backend.
+The application uses a **Linear Regression** model developed with Scikit-learn and integrates it with a FastAPI backend to provide prediction functionality.
 
-The project also demonstrates Docker-based containerization, allowing the application to be packaged and run consistently across different environments.
+The project also demonstrates practical Docker containerization, including building Docker images and running application containers.
 
-## Key Features
+## 02. Key Features
 
-- **Machine Learning Prediction:** Uses Linear Regression to estimate student marks.
-- **FastAPI Backend:** Provides a lightweight API application.
-- **Model Training:** Trains the machine learning model using a Python training script.
-- **Model Persistence:** Saves the trained model as a `.pkl` file.
-- **Docker Containerization:** Packages the application and its dependencies into a Docker image.
-- **Interactive API Documentation:** Provides API documentation through Swagger UI.
-- **Portable Deployment:** Supports running the application through Docker.
+- **Machine Learning:** Predicts student marks using Linear Regression.
+- **FastAPI Backend:** Provides API-based application functionality.
+- **Model Training:** Trains the model through a dedicated Python script.
+- **Model Persistence:** Saves the trained model in `.pkl` format.
+- **Docker Integration:** Packages the application and dependencies into a Docker image.
+- **API Documentation:** Supports interactive Swagger documentation.
+- **Container Execution:** Runs the application inside a Docker container.
 
-## Technology Stack
+## 03. Technology Stack
 
-| Technology        | Purpose                   |
-| ----------------- | ------------------------- |
-| Python 3.12       | Core programming language |
-| FastAPI           | Backend API framework     |
-| Scikit-learn      | Machine learning          |
-| Linear Regression | Prediction algorithm      |
-| NumPy             | Numerical operations      |
-| Joblib            | Model serialization       |
-| Uvicorn           | ASGI application server   |
-| Docker            | Containerization          |
+| Technology | Application |
+|---|---|
+| Python 3.12 | Core development |
+| FastAPI | Backend framework |
+| Scikit-learn | Machine learning |
+| Linear Regression | Prediction algorithm |
+| NumPy | Numerical computation |
+| Joblib | Model persistence |
+| Uvicorn | ASGI server |
+| Docker | Containerization |
 
-## Project Architecture
+## 04. Project Structure
 
 ```text
 Student_MLAPP/
@@ -77,51 +67,44 @@ Student_MLAPP/
     └── student_model.pkl
 ```
 
-**Workflow:**
+## 05. Machine Learning Workflow
 
 ```text
-Study Hours
-     |
-     v
-FastAPI Application
-     |
-     v
-Trained ML Model
-     |
-     v
-Linear Regression
-     |
-     v
-Predicted Marks
+       STUDY HOURS
+            |
+            v
+     INPUT PROCESSING
+            |
+            v
+    TRAINED ML MODEL
+            |
+            v
+    LINEAR REGRESSION
+            |
+            v
+     MARKS PREDICTION
 ```
 
-## Machine Learning Model
+**Model Configuration**
 
-This project uses **Linear Regression**, a supervised machine learning algorithm.
-
-The model is trained using study-hours and marks data.
-
-- Input feature: Study Hours
-- Target variable: Student Marks
+- Input Feature: Study Hours
+- Target Variable: Student Marks
 - Algorithm: Linear Regression
-- Training script: `train_model.py`
-- Saved model: `model/student_model.pkl`
+- Training File: `train_model.py`
+- Saved Model: `model/student_model.pkl`
 
-The included training dataset is a small illustrative dataset for demonstrating the machine learning workflow. It is not a validated model for real academic assessment.
+*Note: The included dataset is illustrative and is intended to demonstrate the machine learning workflow, not to provide validated academic predictions.*
 
-## Getting Started
+## 06. Installation & Setup
 
-### 1. Clone the Repository
+**Step 1 — Clone Repository**
 
 ```bash
 git clone https://github.com/haniaeman2026-pixel/Student_MLAPP.git
-```
-
-```bash
 cd Student_MLAPP
 ```
 
-### 2. Create a Virtual Environment
+**Step 2 — Create Virtual Environment**
 
 ```bash
 python -m venv .venv
@@ -133,147 +116,137 @@ Activate on Windows PowerShell:
 .venv\Scripts\Activate.ps1
 ```
 
-### 3. Install Dependencies
+**Step 3 — Install Dependencies**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Train the Machine Learning Model
+**Step 4 — Train the Model**
 
 ```bash
 python train_model.py
 ```
 
-### 5. Run the FastAPI Application
+**Step 5 — Start FastAPI Server**
 
 ```bash
 uvicorn main:app --host 0.0.0.0 --port 8080
 ```
 
-### 6. Open the Application
+**Step 6 — Access Application**
 
-| Resource         | URL                                                      |
-| ---------------- | -------------------------------------------------------- |
-| Application      | [http://localhost:8080](http://localhost:8080)           |
-| Swagger API Docs | [http://localhost:8080/docs](http://localhost:8080/docs) |
+| Service | Address |
+|---|---|
+| Application | `http://localhost:8080` |
+| Swagger Documentation | `http://localhost:8080/docs` |
 
 ---
 
-## Docker Deployment
+## 07. Docker Implementation
 
-This project has been successfully built and executed using Docker Desktop.
+The application was successfully containerized using Docker Desktop.
 
-### Docker Image
-
-**Docker Hub Repository:**
-
-[https://hub.docker.com/r/haniaeman2026/student-ml-app](https://hub.docker.com/r/haniaeman2026/student-ml-app)
-
-### Pull the Docker Image
-
-```bash
-docker pull haniaeman2026/student-ml-app:latest
-```
-
-### Run the Container
-
-```bash
-docker run -d --name student-ml-container -p 8080:8080 haniaeman2026/student-ml-app:latest
-```
-
-### Check Running Containers
-
-```bash
-docker ps
-```
-
-### Access the Application
-
-```text
-http://localhost:8080
-```
-
-### Access API Documentation
-
-```text
-http://localhost:8080/docs
-```
-
-### Docker Build Command
-
-To build the image locally:
+**Docker Build**
 
 ```bash
 docker build --no-cache -t student-ml-app:latest .
 ```
 
-### Docker Image Information
+**Run Docker Container**
 
-| Property       | Value                  |
-| -------------- | ---------------------- |
-| Image Name     | `student-ml-app`       |
-| Image Tag      | `latest`               |
+```bash
+docker run -d --name student-ml-container -p 8080:8080 student-ml-app:latest
+```
+
+**Verify Running Container**
+
+```bash
+docker ps
+```
+
+**Docker Configuration**
+
+| Configuration | Value |
+|---|---|
+| Image Name | `student-ml-app` |
+| Image Tag | `latest` |
 | Container Name | `student-ml-container` |
-| Host Port      | `8080`                 |
-| Container Port | `8080`                 |
-| Base Image     | `python:3.12-bookworm` |
+| Base Image | `python:3.12-bookworm` |
+| Host Port | `8080` |
+| Container Port | `8080` |
 
----
+**Docker Workflow**
 
-## Project Links
+```text
+       PROJECT FILES
+             |
+             v
+        DOCKERFILE
+             |
+             v
+        DOCKER BUILD
+             |
+             v
+       DOCKER IMAGE
+             |
+             v
+      DOCKER CONTAINER
+             |
+             v
+       RUNNING APP
+```
 
-\<div align="center">
+## 08. Skills Demonstrated
 
-\<a href="[https://github.com/haniaeman2026-pixel/Student_MLAPP](https://github.com/haniaeman2026-pixel/Student_MLAPP)">   \<img src="[https://img.shields.io/badge/GitHub-View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-View%20Source%20Code-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+- Python application development
+- Machine learning model development
+- Data preprocessing and numerical computing
+- FastAPI backend development
+- REST API fundamentals
+- Model training and serialization
+- Dockerfile configuration
+- Docker image creation
+- Container lifecycle management
+- Application execution through port mapping
 
-\<a href="[https://hub.docker.com/r/haniaeman2026/student-ml-app](https://hub.docker.com/r/haniaeman2026/student-ml-app)">   \<img src="[https://img.shields.io/badge/Docker%20Hub-View%20Image-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Docker%20Hub-View%20Image-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" /> \</a>
+## 09. Future Enhancements
 
-\</div>
-
-## Learning Outcomes
-
-Through this project, the following practical skills were demonstrated:
-
-- Developing a machine learning application using Python.
-- Training and saving a Scikit-learn model.
-- Building a backend using FastAPI.
-- Managing Python project dependencies.
-- Creating and configuring a Dockerfile.
-- Building Docker images.
-- Running and managing Docker containers.
-- Publishing a Docker image to Docker Hub.
-- Accessing an application through a container port.
-
-## Future Improvements
-
+- Integrate a larger and validated dataset.
 - Add model evaluation metrics.
-- Use a larger, validated student-performance dataset.
-- Improve input validation and error handling.
-- Add prediction history.
-- Develop a dedicated frontend interface.
-- Implement automated testing and CI/CD.
+- Improve API validation and error handling.
+- Introduce prediction history.
+- Develop a dedicated frontend dashboard.
+- Add automated testing and CI/CD integration.
 
 ---
 
-\<div align="center">
+## 10. Project Repository
 
-### Developed By
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=100&color=0:07111F,50:142D4E,100:2563EB&text=HANIA%20EMAN&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=55](https://capsule-render.vercel.app/api?type=rect\&height=100\&color=0:07111F,50:142D4E,100:2563EB\&text=HANIA%20EMAN\&fontSize=35\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=55)" width="100%" />
+<a href="https://github.com/haniaeman2026-pixel/Student_MLAPP">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=130&color=0:07111F,50:142D4E,100:2563EB&text=DEVELOPED%20BY&fontSize=22&fontColor=CBD5E1&fontAlignY=32&desc=HANIA%20EMAN&descSize=38&descAlignY=72&animation=fadeIn" />
 
 **AI & Data Science | Python Development | Machine Learning**
 
-\<br/>
+<a href="https://github.com/haniaeman2026-pixel">
+<img src="https://img.shields.io/badge/GitHub-haniaeman2026--pixel-181717?style=for-the-badge&logo=github" />
+</a>
 
-\<a href="[https://github.com/haniaeman2026-pixel](https://github.com/haniaeman2026-pixel)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-haniaeman2026--pixel-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-haniaeman2026--pixel-181717?style=for-the-badge\&logo=github)" />
-\</a>
+<br/><br/>
 
-\<br/>\<br/>
+*Building intelligent solutions through code, data and innovation.*
 
-*Building practical solutions with Machine Learning and AI.*
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,50:102A43,100:07111F" />
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563EB,50:102A43,100:07111F](https://capsule-render.vercel.app/api?type=waving\&height=120\&section=footer\&color=0:2563EB,50:102A43,100:07111F)" width="100%" />
-
-\</div>
+</div>
